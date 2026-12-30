@@ -1,0 +1,1479 @@
+{
+ "list": "Where to submit an AI tool, MCP server or startup",
+ "checked": "2026-12-30",
+ "groups": [
+  "AI tool directories",
+  "MCP server and agent directories",
+  "Startup and SaaS directories",
+  "Launch sites",
+  "Review sites",
+  "Places for agencies",
+  "Developer tools"
+ ],
+ "places": [
+  {
+   "name": "aiapps.com",
+   "group": "AI tool directories",
+   "submit": "https://www.aiapps.com/submit/",
+   "cost": "Paid",
+   "host": "aiapps.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "aidepot.co",
+   "group": "AI tool directories",
+   "submit": "https://aidepot.co/submit",
+   "cost": "Paid",
+   "host": "aidepot.co",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "aidirectori.es",
+   "group": "AI tool directories",
+   "submit": "https://www.aidirectori.es/submit-ai-tool",
+   "cost": "Free",
+   "host": "aidirectori.es",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "aidirs.best",
+   "group": "AI tool directories",
+   "submit": "https://aidirs.best/submit",
+   "cost": "Free with a condition",
+   "host": "aidirs.best",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "aihuntlist.com",
+   "group": "AI tool directories",
+   "submit": "https://aihuntlist.com/login",
+   "cost": "Free",
+   "host": "aihuntlist.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "aijet.cc",
+   "group": "AI tool directories",
+   "submit": "https://aijet.cc/submit",
+   "cost": "Free",
+   "host": "aijet.cc",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "aiservicesindex.com",
+   "group": "AI tool directories",
+   "submit": "https://aiservicesindex.com/submit",
+   "cost": "Free with a condition",
+   "host": "aiservicesindex.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "aitoolboard.com",
+   "group": "AI tool directories",
+   "submit": "https://aitoolboard.com/submit",
+   "cost": "Free",
+   "host": "aitoolboard.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "aitoolindex.io",
+   "group": "AI tool directories",
+   "submit": "https://aitoolindex.io/submit",
+   "cost": "Free",
+   "host": "aitoolindex.io",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "aitools.fyi",
+   "group": "AI tool directories",
+   "submit": "https://tally.so/r/2EkV4g?ref=boostmytool.com",
+   "cost": "Not stated",
+   "host": "aitools.fyi",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "aitools.inc",
+   "group": "AI tool directories",
+   "submit": "https://aitools.inc/",
+   "cost": "Paid",
+   "host": "aitools.inc",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "aitools.sh",
+   "group": "AI tool directories",
+   "submit": "https://aitools.sh/submit-a-tool/",
+   "cost": "Free",
+   "host": "aitools.sh",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "aitoolshunt.com",
+   "group": "AI tool directories",
+   "submit": "https://aitoolshunt.com/submit-ai-tool/",
+   "cost": "Paid",
+   "host": "aitoolshunt.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "aitoolsmarketer.com",
+   "group": "AI tool directories",
+   "submit": "https://aitoolsmarketer.com/submit/",
+   "cost": "Not stated",
+   "host": "aitoolsmarketer.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "aitoolswiki.com",
+   "group": "AI tool directories",
+   "submit": "https://aitoolswiki.com/submit-tool",
+   "cost": "Not stated",
+   "host": "aitoolswiki.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "aitooltracker.com",
+   "group": "AI tool directories",
+   "submit": "https://aitooltracker.com/pages/submit-tool",
+   "cost": "Paid",
+   "host": "aitooltracker.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "aitoolzdir.com",
+   "group": "AI tool directories",
+   "submit": "https://www.aitoolzdir.com/submit",
+   "cost": "Free with a condition",
+   "host": "aitoolzdir.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "aitoptools.com",
+   "group": "AI tool directories",
+   "submit": "https://aitoptools.com/claim-your-tool/",
+   "cost": "Paid",
+   "host": "aitoptools.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "aiwith.me",
+   "group": "AI tool directories",
+   "submit": "https://aiwith.me/submit/",
+   "cost": "Paid",
+   "host": "aiwith.me",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "bai.tools",
+   "group": "AI tool directories",
+   "submit": "https://bai.tools/submit-ai-tools",
+   "cost": "Free",
+   "host": "bai.tools",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "best-ai.org",
+   "group": "AI tool directories",
+   "submit": "https://best-ai.org/submit-tool",
+   "cost": "Free",
+   "host": "best-ai.org",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "dokeyai.com",
+   "group": "AI tool directories",
+   "submit": "https://dokeyai.com/submit",
+   "cost": "Free with a condition",
+   "host": "dokeyai.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "eliteai.tools",
+   "group": "AI tool directories",
+   "submit": "https://eliteai.tools/tool/submit-new-tool?tab=launch",
+   "cost": "Paid",
+   "host": "eliteai.tools",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "every-ai.com",
+   "group": "AI tool directories",
+   "submit": "https://every-ai.com/submit",
+   "cost": "Not stated",
+   "host": "every-ai.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "futuretools.io",
+   "group": "AI tool directories",
+   "submit": "https://futuretools.io/submit-a-tool",
+   "cost": "Not stated",
+   "host": "futuretools.io",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "getaitools.site",
+   "group": "AI tool directories",
+   "submit": "https://getaitools.site/submit",
+   "cost": "Not stated",
+   "host": "getaitools.site",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "intelligenttools.co",
+   "group": "AI tool directories",
+   "submit": "https://intelligenttools.co/submit",
+   "cost": "Free",
+   "host": "intelligenttools.co",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "lachief.io",
+   "group": "AI tool directories",
+   "submit": "https://tally.so/r/w4Jb4b",
+   "cost": "Free",
+   "host": "lachief.io",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "launchboosts.com",
+   "group": "AI tool directories",
+   "submit": "https://launchboosts.com/auth/signin?callbackUrl=/submit",
+   "cost": "Free",
+   "host": "launchboosts.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "launched.tools",
+   "group": "AI tool directories",
+   "submit": "https://launched.tools/submit",
+   "cost": "Free",
+   "host": "launched.tools",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "listmyai.net",
+   "group": "AI tool directories",
+   "submit": "https://listmyai.net/submit-ai-tools",
+   "cost": "Paid",
+   "host": "listmyai.net",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "listyourtool.com",
+   "group": "AI tool directories",
+   "submit": "https://www.listyourtool.com/submit-tool",
+   "cost": "Free",
+   "host": "listyourtool.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "navtools.ai",
+   "group": "AI tool directories",
+   "submit": "https://navtools.ai/submit",
+   "cost": "Free",
+   "host": "navtools.ai",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "nextpedia.io",
+   "group": "AI tool directories",
+   "submit": "https://nextpedia.io/submit-tool/",
+   "cost": "Not stated",
+   "host": "nextpedia.io",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "poweredbyai.app",
+   "group": "AI tool directories",
+   "submit": "https://poweredbyai.app/submit-tool",
+   "cost": "Not stated",
+   "host": "poweredbyai.app",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "powerfulai.tools",
+   "group": "AI tool directories",
+   "submit": "https://www.powerfulai.tools/",
+   "cost": "Not stated",
+   "host": "powerfulai.tools",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "rankyourai.com",
+   "group": "AI tool directories",
+   "submit": "https://rankyourai.com/p/submit/",
+   "cost": "Paid",
+   "host": "rankyourai.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "searchaidirectory.com",
+   "group": "AI tool directories",
+   "submit": "https://searchaidirectory.com/submit",
+   "cost": "Free",
+   "host": "searchaidirectory.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "startupaitools.com",
+   "group": "AI tool directories",
+   "submit": "https://www.startupaitools.com/submit-ai-tools/",
+   "cost": "Paid",
+   "host": "startupaitools.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "thetooldirectory.com",
+   "group": "AI tool directories",
+   "submit": "https://thetooldirectory.com/submit-a-tool/",
+   "cost": "Free",
+   "host": "thetooldirectory.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "tooldirectory.ai",
+   "group": "AI tool directories",
+   "submit": "https://tooldirectory.ai/submit-tool",
+   "cost": "Paid",
+   "host": "tooldirectory.ai",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "toolhunter.ai",
+   "group": "AI tool directories",
+   "submit": "https://toolhunter.ai/login?redirect=/submit-a-tool&intent=submit",
+   "cost": "Free",
+   "host": "toolhunter.ai",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "toolify.ai",
+   "group": "AI tool directories",
+   "submit": "https://www.toolify.ai/submit",
+   "cost": "Paid",
+   "host": "toolify.ai",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "toolpasta.com",
+   "group": "AI tool directories",
+   "submit": "https://robopost.app/toolpasta/submit",
+   "cost": "Paid",
+   "host": "toolpasta.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "toolscout.ai",
+   "group": "AI tool directories",
+   "submit": "https://toolscout.ai/submit",
+   "cost": "Free",
+   "host": "toolscout.ai",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "uno.directory",
+   "group": "AI tool directories",
+   "submit": "https://uno.directory/auth/signin",
+   "cost": "Free with a condition",
+   "host": "uno.directory",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "yaatd.com",
+   "group": "AI tool directories",
+   "submit": "https://yaatd.com/submit/",
+   "cost": "Free",
+   "host": "yaatd.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "a2a-registry.org",
+   "group": "MCP server and agent directories",
+   "submit": "https://www.a2a-registry.org/submit",
+   "cost": "Free",
+   "host": "a2a-registry.org",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "a2a.directory",
+   "group": "MCP server and agent directories",
+   "submit": "https://a2a.directory/submit/",
+   "cost": "Not stated",
+   "host": "a2a.directory",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Agent Index",
+   "group": "MCP server and agent directories",
+   "submit": "https://aiagentindex.com/get-listed/",
+   "cost": "Paid",
+   "host": "aiagentindex.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "agent-finder.co",
+   "group": "MCP server and agent directories",
+   "submit": "https://agent-finder.co/get-listed",
+   "cost": "Not stated",
+   "host": "agent-finder.co",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "agentic.ai",
+   "group": "MCP server and agent directories",
+   "submit": "https://agentic.ai/submit",
+   "cost": "Free",
+   "host": "agentic.ai",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "agenticskills.io",
+   "group": "MCP server and agent directories",
+   "submit": "https://agenticskills.io/submit?type=mcp",
+   "cost": "Free",
+   "host": "agenticskills.io",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "agentlaunch.tools",
+   "group": "MCP server and agent directories",
+   "submit": "https://agentlaunch.tools/submit",
+   "cost": "Free with a condition",
+   "host": "agentlaunch.tools",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "agents.net",
+   "group": "MCP server and agent directories",
+   "submit": "https://agents.net/submit-your-agent",
+   "cost": "Free",
+   "host": "agents.net",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "agentshare.dev",
+   "group": "MCP server and agent directories",
+   "submit": "https://agentshare.dev/registry",
+   "cost": "Free",
+   "host": "agentshare.dev",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "agentsindex.ai",
+   "group": "MCP server and agent directories",
+   "submit": "https://agentsindex.ai/join#join",
+   "cost": "Not stated",
+   "host": "agentsindex.ai",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "agentskb.com",
+   "group": "MCP server and agent directories",
+   "submit": "https://agentskb.com/submit/",
+   "cost": "Free",
+   "host": "agentskb.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "agentwork.tools",
+   "group": "MCP server and agent directories",
+   "submit": "https://agentwork.tools/submit",
+   "cost": "Free",
+   "host": "agentwork.tools",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "aiagents.directory",
+   "group": "MCP server and agent directories",
+   "submit": "https://aiagents.directory/submit/",
+   "cost": "Free",
+   "host": "aiagents.directory",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "aiagentsdirectory.com",
+   "group": "MCP server and agent directories",
+   "submit": "https://aiagentsdirectory.com/submit-agent",
+   "cost": "Free",
+   "host": "aiagentsdirectory.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "aiagentslist.com",
+   "group": "MCP server and agent directories",
+   "submit": "https://aiagentslist.com/submit",
+   "cost": "Paid",
+   "host": "aiagentslist.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "aiagentslisting.com",
+   "group": "MCP server and agent directories",
+   "submit": "https://aiagentslisting.com/submit",
+   "cost": "Free",
+   "host": "aiagentslisting.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "allmcps.com",
+   "group": "MCP server and agent directories",
+   "submit": "https://allmcps.com/submit",
+   "cost": "Free",
+   "host": "allmcps.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "apis.guru",
+   "group": "MCP server and agent directories",
+   "submit": "https://apis.guru/add-api",
+   "cost": "Not stated",
+   "host": "apis.guru",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "apis.io",
+   "group": "MCP server and agent directories",
+   "submit": "https://apis.io/add/",
+   "cost": "Not stated",
+   "host": "apis.io",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "apislist.com",
+   "group": "MCP server and agent directories",
+   "submit": "https://apislist.com/api/add",
+   "cost": "Not stated",
+   "host": "apislist.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "apitracker.io",
+   "group": "MCP server and agent directories",
+   "submit": "https://apitracker.io/submit",
+   "cost": "Not stated",
+   "host": "apitracker.io",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "bestaiagents.ai",
+   "group": "MCP server and agent directories",
+   "submit": "https://bestaiagents.ai/submit",
+   "cost": "Not stated",
+   "host": "bestaiagents.ai",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "bestaiagents.org",
+   "group": "MCP server and agent directories",
+   "submit": "https://bestaiagents.org/submit/",
+   "cost": "Free",
+   "host": "bestaiagents.org",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "claudemarket.ai",
+   "group": "MCP server and agent directories",
+   "submit": "https://www.claudemarket.ai/submit",
+   "cost": "Paid",
+   "host": "claudemarket.ai",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "directory.llmstxt.cloud",
+   "group": "MCP server and agent directories",
+   "submit": "https://directory.llmstxt.cloud/submit",
+   "cost": "Not stated",
+   "host": "directory.llmstxt.cloud",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "findyouragent.ai",
+   "group": "MCP server and agent directories",
+   "submit": "https://findyouragent.ai/users/sign_in",
+   "cost": "Free",
+   "host": "findyouragent.ai",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "freepublicapis.com",
+   "group": "MCP server and agent directories",
+   "submit": "https://www.freepublicapis.com/new",
+   "cost": "Paid",
+   "host": "freepublicapis.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "gptacademy.co",
+   "group": "MCP server and agent directories",
+   "submit": "https://www.gptacademy.co/submit",
+   "cost": "Not stated",
+   "host": "gptacademy.co",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "launchmcp.co",
+   "group": "MCP server and agent directories",
+   "submit": "https://launchmcp.co/submit",
+   "cost": "Free",
+   "host": "launchmcp.co",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "llmstxt.site",
+   "group": "MCP server and agent directories",
+   "submit": "https://llmstxt.site/submit",
+   "cost": "Not stated",
+   "host": "llmstxt.site",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "llmstxthub.com",
+   "group": "MCP server and agent directories",
+   "submit": "https://llmstxthub.com/login",
+   "cost": "Not stated",
+   "host": "llmstxthub.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "mcp-hunter.com",
+   "group": "MCP server and agent directories",
+   "submit": "https://mcp-hunter.com/submit",
+   "cost": "Free",
+   "host": "mcp-hunter.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "mcp.aibase.com",
+   "group": "MCP server and agent directories",
+   "submit": "https://mcp.aibase.com/submit",
+   "cost": "Free",
+   "host": "mcp.aibase.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "mcp.directory",
+   "group": "MCP server and agent directories",
+   "submit": "https://mcp.directory/submit",
+   "cost": "Not stated",
+   "host": "mcp.directory",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "mcp.so",
+   "group": "MCP server and agent directories",
+   "submit": "https://mcp.so/submit",
+   "cost": "Paid",
+   "host": "mcp.so",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "mcpbundles.com",
+   "group": "MCP server and agent directories",
+   "submit": "https://www.mcpbundles.com/mcp-analysis?intent=publish",
+   "cost": "Not stated",
+   "host": "mcpbundles.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "mcphubs.ai",
+   "group": "MCP server and agent directories",
+   "submit": "https://www.mcphubs.ai/submit",
+   "cost": "Not stated",
+   "host": "mcphubs.ai",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "mcpmarket.com",
+   "group": "MCP server and agent directories",
+   "submit": "https://mcpmarket.com/submit",
+   "cost": "Not stated",
+   "host": "mcpmarket.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "mcpservers.org",
+   "group": "MCP server and agent directories",
+   "submit": "https://mcpservers.org/submit",
+   "cost": "Not stated",
+   "host": "mcpservers.org",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "neuronto.com",
+   "group": "MCP server and agent directories",
+   "submit": "https://neuronto.com/submit",
+   "cost": "Free",
+   "host": "neuronto.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "publicapis.io",
+   "group": "MCP server and agent directories",
+   "submit": "https://publicapis.io/submit",
+   "cost": "Free",
+   "host": "publicapis.io",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "submitaiagent.com",
+   "group": "MCP server and agent directories",
+   "submit": "https://submitaiagent.com/submit",
+   "cost": "Paid",
+   "host": "submitaiagent.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "theagentsindex.com",
+   "group": "MCP server and agent directories",
+   "submit": "https://theagentsindex.com/join#join",
+   "cost": "Not stated",
+   "host": "theagentsindex.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "toolsdk.ai",
+   "group": "MCP server and agent directories",
+   "submit": "https://github.com/toolsdk-ai/toolsdk-mcp-registry",
+   "cost": "Not stated",
+   "host": "toolsdk.ai",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "webmcp.com",
+   "group": "MCP server and agent directories",
+   "submit": "https://webmcp.com/?path=register",
+   "cost": "Not stated",
+   "host": "webmcp.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "betalist.com",
+   "group": "Startup and SaaS directories",
+   "submit": "https://betalist.com/submissions/new",
+   "cost": "Paid",
+   "host": "betalist.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "buildlist.io",
+   "group": "Startup and SaaS directories",
+   "submit": "https://buildlist.io/submit",
+   "cost": "Free with a condition",
+   "host": "buildlist.io",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "buildvoyage.com",
+   "group": "Startup and SaaS directories",
+   "submit": "https://buildvoyage.com/submit",
+   "cost": "Not stated",
+   "host": "buildvoyage.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "builtbyindies.com",
+   "group": "Startup and SaaS directories",
+   "submit": "https://builtbyindies.com/login?next=%2Fsubmit",
+   "cost": "Free",
+   "host": "builtbyindies.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "dailypings.com",
+   "group": "Startup and SaaS directories",
+   "submit": "https://dailypings.com/sign-in?callbackURL=%2Fsubmit",
+   "cost": "Free",
+   "host": "dailypings.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "devhunt.org",
+   "group": "Startup and SaaS directories",
+   "submit": "https://listingbott.com/",
+   "cost": "Not stated",
+   "host": "devhunt.org",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "listmysaas.xyz",
+   "group": "Startup and SaaS directories",
+   "submit": "https://listmysaas.xyz/submit",
+   "cost": "Free",
+   "host": "listmysaas.xyz",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "peerpush.com",
+   "group": "Startup and SaaS directories",
+   "submit": "https://peerpush.com/submit",
+   "cost": "Free",
+   "host": "peerpush.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "publishyoursaas.com",
+   "group": "Startup and SaaS directories",
+   "submit": "https://publishyoursaas.com/signin?next=%2Fdashboard%2Flistings%2Fnew%3Fplan%3Dstarter",
+   "cost": "Free",
+   "host": "publishyoursaas.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "resource.fyi",
+   "group": "Startup and SaaS directories",
+   "submit": "https://resource.fyi/login",
+   "cost": "Free",
+   "host": "resource.fyi",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "saasbison.com",
+   "group": "Startup and SaaS directories",
+   "submit": "https://saasbison.com/submit",
+   "cost": "Free",
+   "host": "saasbison.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "saasgrow.app",
+   "group": "Startup and SaaS directories",
+   "submit": "https://startuptrusted.com/",
+   "cost": "Free",
+   "host": "saasgrow.app",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "saashunt.best",
+   "group": "Startup and SaaS directories",
+   "submit": "https://saashunt.best/sign-in?redirect=/projects/submit",
+   "cost": "Free",
+   "host": "saashunt.best",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "saaslineup.com",
+   "group": "Startup and SaaS directories",
+   "submit": "https://saaslineup.com/submit/",
+   "cost": "Free with a condition",
+   "host": "saaslineup.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "saasplace.io",
+   "group": "Startup and SaaS directories",
+   "submit": "https://saasplace.io/submit/",
+   "cost": "Not stated",
+   "host": "saasplace.io",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "startup.sx",
+   "group": "Startup and SaaS directories",
+   "submit": "https://www.startup.sx/login",
+   "cost": "Paid",
+   "host": "startup.sx",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "startupbuffer.com",
+   "group": "Startup and SaaS directories",
+   "submit": "https://startupbuffer.com/site/submit",
+   "cost": "Free",
+   "host": "startupbuffer.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "startupcollections.com",
+   "group": "Startup and SaaS directories",
+   "submit": "https://startupcollections.com/submit-product/",
+   "cost": "Not stated",
+   "host": "startupcollections.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "startupfa.st",
+   "group": "Startup and SaaS directories",
+   "submit": "https://www.startupfa.st/submit",
+   "cost": "Free",
+   "host": "startupfa.st",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "startupheroes.io",
+   "group": "Startup and SaaS directories",
+   "submit": "https://startupheroes.io/submit/startup/",
+   "cost": "Paid",
+   "host": "startupheroes.io",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "startuplist.africa",
+   "group": "Startup and SaaS directories",
+   "submit": "https://www.startuplist.africa/submit-startup",
+   "cost": "Free",
+   "host": "startuplist.africa",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "startupstash.com",
+   "group": "Startup and SaaS directories",
+   "submit": "https://startupstash.com/get-listed/",
+   "cost": "Free",
+   "host": "startupstash.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "startuptrusted.com",
+   "group": "Startup and SaaS directories",
+   "submit": "https://startuptrusted.com/login?callbackUrl=%2Fsubmit",
+   "cost": "Free with a condition",
+   "host": "startuptrusted.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "submitmysaas.com",
+   "group": "Startup and SaaS directories",
+   "submit": "https://submitmysaas.com/sign-in?redirect=/projects/submit",
+   "cost": "Free",
+   "host": "submitmysaas.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "sumodir.com",
+   "group": "Startup and SaaS directories",
+   "submit": "https://sumodir.com/submit",
+   "cost": "Free",
+   "host": "sumodir.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "thehackstack.com",
+   "group": "Startup and SaaS directories",
+   "submit": "https://thehackstack.com/login",
+   "cost": "Free",
+   "host": "thehackstack.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "thestartupinc.com",
+   "group": "Startup and SaaS directories",
+   "submit": "https://thestartupinc.com/submit-startup/",
+   "cost": "Not stated",
+   "host": "thestartupinc.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "tinystartups.com",
+   "group": "Startup and SaaS directories",
+   "submit": "https://www.tinystartups.com/submit",
+   "cost": "Paid",
+   "host": "tinystartups.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "tooldirs.com",
+   "group": "Startup and SaaS directories",
+   "submit": "https://tooldirs.com/submit",
+   "cost": "Free",
+   "host": "tooldirs.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "toolfolio.com",
+   "group": "Startup and SaaS directories",
+   "submit": "https://toolfolio.com/tools/launchnow",
+   "cost": "Paid",
+   "host": "toolfolio.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "toolhub.me",
+   "group": "Startup and SaaS directories",
+   "submit": "https://toolhub.me/pages/submit/",
+   "cost": "Not stated",
+   "host": "toolhub.me",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "auraplusplus.com",
+   "group": "Launch sites",
+   "submit": "https://auraplusplus.com/sign-in?redirect=/projects/submit",
+   "cost": "Free",
+   "host": "auraplusplus.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "betterlaunch.co",
+   "group": "Launch sites",
+   "submit": "https://www.betterlaunch.co/sign-in?redirect_url=https%3A%2F%2Fwww.betterlaunch.co%2Fsubmit",
+   "cost": "Free",
+   "host": "betterlaunch.co",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "early.tools",
+   "group": "Launch sites",
+   "submit": "https://www.early.tools/submit",
+   "cost": "Free",
+   "host": "early.tools",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "easysaveai.com",
+   "group": "Launch sites",
+   "submit": "https://easysaveai.com/submit",
+   "cost": "Free",
+   "host": "easysaveai.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "fastlaunch.io",
+   "group": "Launch sites",
+   "submit": "https://fastlaunch.io/sign-in?redirect=/projects/submit",
+   "cost": "Free",
+   "host": "fastlaunch.io",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "fridayhunt.com",
+   "group": "Launch sites",
+   "submit": "https://fridayhunt.com/sign-in?redirect=/projects/submit",
+   "cost": "Free",
+   "host": "fridayhunt.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "hunt0.com",
+   "group": "Launch sites",
+   "submit": "https://hunt0.com/submit",
+   "cost": "Free",
+   "host": "hunt0.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "kickproduct.com",
+   "group": "Launch sites",
+   "submit": "https://kickproduct.com/auth/signup",
+   "cost": "Free",
+   "host": "kickproduct.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "launchboard.dev",
+   "group": "Launch sites",
+   "submit": "https://www.launchboard.dev/pricing",
+   "cost": "Free with a condition",
+   "host": "launchboard.dev",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "launchigniter.com",
+   "group": "Launch sites",
+   "submit": "https://launchigniter.com/submit",
+   "cost": "Free",
+   "host": "launchigniter.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "launchit.fast",
+   "group": "Launch sites",
+   "submit": "https://launchit.fast/submit",
+   "cost": "Free",
+   "host": "launchit.fast",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "launchory.app",
+   "group": "Launch sites",
+   "submit": "https://www.launchory.app/submit",
+   "cost": "Paid",
+   "host": "launchory.app",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "launchtory.com",
+   "group": "Launch sites",
+   "submit": "https://launchtory.com/projects/new",
+   "cost": "Free",
+   "host": "launchtory.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "launchvault.dev",
+   "group": "Launch sites",
+   "submit": "https://www.launchvault.dev/sign-in?redirect=%2Fprojects%2Fsubmit",
+   "cost": "Paid",
+   "host": "launchvault.dev",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "launchy.tools",
+   "group": "Launch sites",
+   "submit": "https://launchy.tools/sign-in?callbackURL=%2Fsubmit",
+   "cost": "Free",
+   "host": "launchy.tools",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "nicklaunches.com",
+   "group": "Launch sites",
+   "submit": "https://nicklaunches.com/submit/?ref=best-directories",
+   "cost": "Free",
+   "host": "nicklaunches.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "scrolllaunch.com",
+   "group": "Launch sites",
+   "submit": "https://www.scrolllaunch.com/auth/signin?callbackUrl=%2Fdashboard%2Fproducts%2Fnew",
+   "cost": "Free",
+   "host": "scrolllaunch.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "semilaunch.com",
+   "group": "Launch sites",
+   "submit": "https://semilaunch.com/launch",
+   "cost": "Not stated",
+   "host": "semilaunch.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "shipstry.com",
+   "group": "Launch sites",
+   "submit": "https://shipstry.com/products/submit-by-hand/IcX9oS83i9",
+   "cost": "Free",
+   "host": "shipstry.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "smollaunch.com",
+   "group": "Launch sites",
+   "submit": "https://smollaunch.com/launch-everywhere?source=discovery_rail&utm_source=discovery_rail&utm_medium=rail&utm_campaign=launch_everywhere",
+   "cost": "Not stated",
+   "host": "smollaunch.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "startupslab.site",
+   "group": "Launch sites",
+   "submit": "https://startupslab.site/submit-product",
+   "cost": "Free",
+   "host": "startupslab.site",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "tinylaunchpad.com",
+   "group": "Launch sites",
+   "submit": "https://tinylaunchpad.com/sign-in?redirect=/projects/submit",
+   "cost": "Free",
+   "host": "tinylaunchpad.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "tools.launchllama.co",
+   "group": "Launch sites",
+   "submit": "https://tools.launchllama.co/auth?redirect=%2Fsubmit",
+   "cost": "Free",
+   "host": "tools.launchllama.co",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "weekhack.com",
+   "group": "Launch sites",
+   "submit": "https://www.weekhack.com/auth?next=%2Flaunches%2Fsubmit",
+   "cost": "Free",
+   "host": "weekhack.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "alternative.tools",
+   "group": "Review sites",
+   "submit": "https://alternative.tools/pricing",
+   "cost": "Free",
+   "host": "alternative.tools",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "alternatives.co",
+   "group": "Review sites",
+   "submit": "https://alternatives.co/software/ubersuggest/",
+   "cost": "Not stated",
+   "host": "alternatives.co",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "appcritica.com",
+   "group": "Review sites",
+   "submit": "https://www.appcritica.com/get-listed/",
+   "cost": "Not stated",
+   "host": "appcritica.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "apprater.net",
+   "group": "Review sites",
+   "submit": "https://apprater.net/add",
+   "cost": "Free",
+   "host": "apprater.net",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "awesome.tools",
+   "group": "Review sites",
+   "submit": "https://awesome.tools/submit",
+   "cost": "Free",
+   "host": "awesome.tools",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "crozdesk.com",
+   "group": "Review sites",
+   "submit": "https://vendor.revleads.com/signup",
+   "cost": "Not stated",
+   "host": "crozdesk.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "ebool.com",
+   "group": "Review sites",
+   "submit": "https://www.ebool.com/submit",
+   "cost": "Free",
+   "host": "ebool.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "itjustclicked",
+   "group": "Review sites",
+   "submit": "https://itjustclicked.com/get-listed",
+   "cost": "Paid",
+   "host": "itjustclicked.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "Lister",
+   "group": "Review sites",
+   "submit": "https://www.lister.ai/companies",
+   "cost": "Paid",
+   "host": "lister.ai",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "opensourcealternative.to",
+   "group": "Review sites",
+   "submit": "https://opensourcealternative.to/submit",
+   "cost": "Not stated",
+   "host": "opensourcealternative.to",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "osalt.com",
+   "group": "Review sites",
+   "submit": "https://osalt.com/suggest",
+   "cost": "Not stated",
+   "host": "osalt.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "softwareconnect.com",
+   "group": "Review sites",
+   "submit": "https://softwareconnect.com/partnership/",
+   "cost": "Not stated",
+   "host": "softwareconnect.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "softwarefinder.com",
+   "group": "Review sites",
+   "submit": "https://vendors.softwarefinder.com/",
+   "cost": "Not stated",
+   "host": "softwarefinder.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "softwaresuggest.com",
+   "group": "Review sites",
+   "submit": "https://www.softwaresuggest.com/vendors",
+   "cost": "Free",
+   "host": "softwaresuggest.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "spotsaas.com",
+   "group": "Review sites",
+   "submit": "https://www.spotsaas.com/get-listed",
+   "cost": "Not stated",
+   "host": "spotsaas.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "theopensourcedir.com",
+   "group": "Review sites",
+   "submit": "https://theopensourcedir.com/submit/",
+   "cost": "Free with a condition",
+   "host": "theopensourcedir.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "toolindex.net",
+   "group": "Review sites",
+   "submit": "https://toolindex.net/submit",
+   "cost": "Free with a condition",
+   "host": "toolindex.net",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "toolio.ai",
+   "group": "Review sites",
+   "submit": "https://toolio.ai/submit",
+   "cost": "Not stated",
+   "host": "toolio.ai",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "toolworthy.ai",
+   "group": "Review sites",
+   "submit": "https://www.toolworthy.ai/submit",
+   "cost": "Paid",
+   "host": "toolworthy.ai",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "unita.co",
+   "group": "Review sites",
+   "submit": "https://unita.co/add-community/",
+   "cost": "Not stated",
+   "host": "unita.co",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "agencylist.org",
+   "group": "Places for agencies",
+   "submit": "https://agencylist.org/contact",
+   "cost": "Not stated",
+   "host": "agencylist.org",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "designrush.com",
+   "group": "Places for agencies",
+   "submit": "https://www.designrush.com/best-designs/submit",
+   "cost": "Paid",
+   "host": "designrush.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "selectedfirms.co",
+   "group": "Places for agencies",
+   "submit": "https://selectedfirms.co/get-listed",
+   "cost": "Free",
+   "host": "selectedfirms.co",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "softwareoutsourcing.com",
+   "group": "Places for agencies",
+   "submit": "https://softwareoutsourcing.com/get-listed/",
+   "cost": "Not stated",
+   "host": "softwareoutsourcing.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "aidevlist.io",
+   "group": "Developer tools",
+   "submit": "https://aidevlist.io/submit",
+   "cost": "Not stated",
+   "host": "aidevlist.io",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "devpages.io",
+   "group": "Developer tools",
+   "submit": "https://devpages.io/submit-a-tool",
+   "cost": "Free",
+   "host": "devpages.io",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "devresourc.es",
+   "group": "Developer tools",
+   "submit": "https://devresourc.es/?sign-in=true",
+   "cost": "Free",
+   "host": "devresourc.es",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "devtool.io",
+   "group": "Developer tools",
+   "submit": "https://devtool.io/submit-tool",
+   "cost": "Free",
+   "host": "devtool.io",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "epictools.dev",
+   "group": "Developer tools",
+   "submit": "https://epictools.dev/submit",
+   "cost": "Not stated",
+   "host": "epictools.dev",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "indiehacker.tools",
+   "group": "Developer tools",
+   "submit": "https://www.indiehacker.tools/list-indie-tool",
+   "cost": "Free",
+   "host": "indiehacker.tools",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "madewithbolt.com",
+   "group": "Developer tools",
+   "submit": "https://madewithbolt.com/submit-project",
+   "cost": "Not stated",
+   "host": "madewithbolt.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "madewithlovable.com",
+   "group": "Developer tools",
+   "submit": "https://madewithlovable.com/submit-project",
+   "cost": "Not stated",
+   "host": "madewithlovable.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "madewithvuejs.com",
+   "group": "Developer tools",
+   "submit": "https://madewithvuejs.com/submit",
+   "cost": "Not stated",
+   "host": "madewithvuejs.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "thedevtoolsdir.com",
+   "group": "Developer tools",
+   "submit": "https://thedevtoolsdir.com/submit/",
+   "cost": "Free with a condition",
+   "host": "thedevtoolsdir.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "thedevtoolsindex.com",
+   "group": "Developer tools",
+   "submit": "https://thedevtoolsindex.com/submit/",
+   "cost": "Free with a condition",
+   "host": "thedevtoolsindex.com",
+   "checked": "2026-12-30"
+  },
+  {
+   "name": "thedevtoolslist.com",
+   "group": "Developer tools",
+   "submit": "https://thedevtoolslist.com/submit/",
+   "cost": "Free with a condition",
+   "host": "thedevtoolslist.com",
+   "checked": "2026-12-30"
+  }
+ ]
+}
