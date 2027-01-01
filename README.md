@@ -1,6 +1,6 @@
 # Where to submit an AI tool, MCP server or startup
 
-This list names 183 places where an AI tool, MCP server, AI agent or startup can be submitted or listed. The places are grouped into seven categories and sorted A to Z inside each group. The costs come from each site's own pages, read on 2026-12-30. Many sites ask you to sign in before you can submit.
+This list names 184 places where an AI tool, MCP server, AI agent or startup can be submitted or listed. The places are grouped into seven categories and sorted A to Z inside each group. The costs come from each site's own pages, read on 2026-12-30, 2027-01-01. Many sites ask you to sign in before you can submit.
 
 ## How to read the cost column
 
@@ -109,6 +109,7 @@ Paid upgrades that speed up review or add placement do not change the value when
 | [mcpmarket.com](https://mcpmarket.com/submit) | Not stated | 2026-12-30 |
 | [mcpservers.org](https://mcpservers.org/submit) | Not stated | 2026-12-30 |
 | [neuronto.com](https://neuronto.com/submit) | Free | 2026-12-30 |
+| [Plainstack](https://plainstack.pages.dev/) | Free | 2027-01-01 |
 | [publicapis.io](https://publicapis.io/submit) | Free | 2026-12-30 |
 | [submitaiagent.com](https://submitaiagent.com/submit) | Paid | 2026-12-30 |
 | [theagentsindex.com](https://theagentsindex.com/join#join) | Not stated | 2026-12-30 |

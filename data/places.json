@@ -708,6 +708,14 @@
    "checked": "2026-12-30"
   },
   {
+   "name": "Plainstack",
+   "group": "MCP server and agent directories",
+   "submit": "https://plainstack.pages.dev/",
+   "cost": "Free",
+   "host": "plainstack.pages.dev",
+   "checked": "2027-01-01"
+  },
+  {
    "name": "publicapis.io",
    "group": "MCP server and agent directories",
    "submit": "https://publicapis.io/submit",
