@@ -1,6 +1,6 @@
 # Where to submit an AI tool, MCP server or startup
 
-This list names 184 places where an AI tool, MCP server, AI agent or startup can be submitted or listed. The places are grouped into seven categories and sorted A to Z inside each group. The costs come from each site's own pages, read on 2026-12-30, 2027-01-01. Many sites ask you to sign in before you can submit.
+This list names 185 places where an AI tool, MCP server, AI agent or startup can be submitted or listed. The places are grouped into seven categories and sorted A to Z inside each group. The costs come from each site's own pages, read on 2026-12-30, 2027-01-01. Many sites ask you to sign in before you can submit.
 
 ## How to read the cost column
 
@@ -120,6 +120,7 @@ Paid upgrades that speed up review or add placement do not change the value when
 
 | Place | Cost | Checked |
 | --- | --- | --- |
+| [altworthy.com](https://altworthy.com/submit) | Free | 2027-01-01 |
 | [betalist.com](https://betalist.com/submissions/new) | Paid | 2026-12-30 |
 | [buildlist.io](https://buildlist.io/submit) | Free with a condition | 2026-12-30 |
 | [buildvoyage.com](https://buildvoyage.com/submit) | Not stated | 2026-12-30 |
